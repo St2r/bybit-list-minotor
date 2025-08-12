@@ -1,0 +1,100 @@
+{
+  "success": true,
+  "data": {
+    "total_pages": 57,
+    "total_count": 568,
+    "notices": [
+      {
+        "listed_at": "2025-08-12T16:30:00+09:00",
+        "first_listed_at": "2025-08-12T16:30:00+09:00",
+        "id": 5409,
+        "title": "Market Support for Cyber(CYBER) (KRW, USDT Market)",
+        "category": "Trade",
+        "need_new_badge": true,
+        "need_update_badge": false
+      },
+      {
+        "listed_at": "2025-08-08T11:09:39+09:00",
+        "first_listed_at": "2025-08-08T11:09:39+09:00",
+        "id": 5397,
+        "title": "Market Support for Story(IP) (KRW, BTC, USDT Market)",
+        "category": "Trade",
+        "need_new_badge": false,
+        "need_update_badge": false
+      },
+      {
+        "listed_at": "2025-08-06T13:54:02+09:00",
+        "first_listed_at": "2025-08-06T12:21:00+09:00",
+        "id": 5394,
+        "title": "Market Support for Succinct(PROVE) (KRW, BTC, USDT Market) (Update on Market Support Schedule)",
+        "category": "Trade",
+        "need_new_badge": false,
+        "need_update_badge": false
+      },
+      {
+        "listed_at": "2025-07-29T17:50:00+09:00",
+        "first_listed_at": "2025-07-29T17:50:00+09:00",
+        "id": 5375,
+        "title": "Market Support for Omni Network(OMNI) (KRW Market)",
+        "category": "Trade",
+        "need_new_badge": false,
+        "need_update_badge": false
+      },
+      {
+        "listed_at": "2025-07-28T18:00:00+09:00",
+        "first_listed_at": "2025-07-28T18:00:00+09:00",
+        "id": 5371,
+        "title": "Notice on Termination of Trading Support for Pundi AI(PUNDIAI) (8/28 15:00)",
+        "category": "Trade",
+        "need_new_badge": false,
+        "need_update_badge": false
+      },
+      {
+        "listed_at": "2025-07-28T13:24:25+09:00",
+        "first_listed_at": "2025-07-28T13:24:25+09:00",
+        "id": 5368,
+        "title": "Market Support for Optimism(OP) (KRW, BTC, USDT Market)",
+        "category": "Trade",
+        "need_new_badge": false,
+        "need_update_badge": false
+      },
+      {
+        "listed_at": "2025-07-25T11:19:51+09:00",
+        "first_listed_at": "2025-07-25T11:19:51+09:00",
+        "id": 5364,
+        "title": "Market Support for Huma Finance(HUMA) (BTC, USDT Market)",
+        "category": "Trade",
+        "need_new_badge": false,
+        "need_update_badge": false
+      },
+      {
+        "listed_at": "2025-07-25T11:19:50+09:00",
+        "first_listed_at": "2025-07-25T11:19:50+09:00",
+        "id": 5363,
+        "title": "Market Support for Maple Finance(SYRUP) (KRW, BTC, USDT Market)",
+        "category": "Trade",
+        "need_new_badge": false,
+        "need_update_badge": false
+      },
+      {
+        "listed_at": "2025-07-23T18:00:00+09:00",
+        "first_listed_at": "2025-07-23T18:00:00+09:00",
+        "id": 5359,
+        "title": "Notice on Termination of Trading Support for Quiztok(QTCON) (8/25 15:00)",
+        "category": "Trade",
+        "need_new_badge": false,
+        "need_update_badge": false
+      },
+      {
+        "listed_at": "2025-07-21T18:20:01+09:00",
+        "first_listed_at": "2025-07-21T18:20:01+09:00",
+        "id": 5346,
+        "title": "Notice on Termination of Trading Support for Strike(STRIKE) (8/21 15:00)",
+        "category": "Trade",
+        "need_new_badge": false,
+        "need_update_badge": false
+      }
+    ],
+    "fixed_notices": []
+  }
+}

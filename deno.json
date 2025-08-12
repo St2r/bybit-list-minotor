@@ -1,0 +1,10 @@
+{
+  "tasks": {
+    "dev": "deno run --watch src/main.ts"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1",
+    "gate-api": "npm:gate-api@^6.104.3",
+    "zod": "npm:zod@^4.0.17"
+  }
+}
